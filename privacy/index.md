@@ -19,6 +19,7 @@ permalink: /privacy/
 - **Household sharing is optional and off until you set it up.** If you share your household, its information is stored in **the sharing owner's iCloud account** using Apple's iCloud (CloudKit), and is shared **only with the parents the owner invites** through Apple's sharing.
 - **Famivo doesn't send your household's information to me**, or to advertisers or analytics companies, whether you share it or not.
 - Famivo contains **no advertising, no analytics and no tracking**.
+- If you choose in iOS to share diagnostics with app developers, Apple may send me **crash and performance reports** about Famivo that don't identify you (section 4).
 - Some features use **Apple services built into iOS**, such as iCloud, speech recognition, Face ID, Calendar, notifications and your iPhone's own backups. Apple handles that data under Apple's privacy policy.
 - **Deleting the app does not delete household information stored in iCloud** or copies on other parents' iPhones (see section 7).
 
@@ -75,7 +76,8 @@ Famivo asks iCloud about your account **only when you choose Set Up Sharing**, o
 
 I don't build analytics into Famivo. However:
 
-- If you have chosen in iOS to share analytics with app developers (**Settings → Privacy & Security → Analytics & Improvements**), Apple may share crash reports and usage statistics about Famivo with me. Apple decides what is included.
+- **Crash and performance reports.** If you have turned on **Share With App Developers** in iOS (**Settings → Privacy & Security → Analytics & Improvements**), Apple may give me crash reports and performance information about Famivo, such as launch time, hangs, memory use and battery use. Apple collects these reports and decides what is included. Apple says the information it collects this way doesn't identify you personally. I don't link these reports to you, I don't use them for tracking, and I use them only to find and fix problems and improve how reliably Famivo works. You can manage diagnostic sharing with app developers in iOS Settings → Privacy & Security → Analytics & Improvements. You can change it at any time.
+- Apple may also show me **aggregated statistics** about Famivo, such as how many devices use it and how often it crashes. These don't show individual users.
 - If you test Famivo through **TestFlight**: if I invite you by email, App Store Connect shows me your name and email address; if you join through a public link, you are shown to me anonymously. For testers who install the app, Apple also shows me information such as your tester status and group, app version, device and platform, sessions, crashes and any feedback you choose to send.
 - Apple provides me with App Store information such as download and sales reports.
 - If you email me, I receive your email address and whatever you include in your message (see section 9).
